@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10233f">
+<meta name="description" content="Aplikasi pengelolaan operasional Counter Sukaraja."><title>Counter Sukaraja | Sistem Operasional</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="src/styles/styles.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar"><div class="brand"><div class="brand-mark">CS</div><div><b>COUNTER SUKARAJA</b><small>Sistem Operasional</small></div><button class="icon-btn mobile-close" id="closeSidebar" aria-label="Tutup menu">×</button></div>
+<div class="branch-card"><span class="branch-symbol">⌂</span><div><small>LOKASI AKTIF</small><b id="branchName">Cabang Utama</b></div><span class="muted">⌄</span></div>
+<nav id="navigation" class="navigation" aria-label="Navigasi utama">
+<div class="nav-label">BERANDA</div><button class="nav-item active" data-page="dashboard"><span>▦</span>Ringkasan usaha</button>
+<div class="nav-label">KEGIATAN USAHA</div><button class="nav-item" data-page="sales"><span>▣</span>Penjualan & kasir</button><button class="nav-item" data-page="inventory"><span>▤</span>Barang & persediaan</button><button class="nav-item" data-page="repairs"><span>⚒</span>Servis HP</button><button class="nav-item" data-page="customers"><span>♙</span>Pelanggan</button><button class="nav-item" data-page="suppliers"><span>♧</span>Pemasok</button>
+<div class="nav-label">UANG & LAPORAN</div><button class="nav-item" data-page="finance"><span>◈</span>Keuangan & kas</button><button class="nav-item" data-page="deposits"><span>◎</span>Deposit pelanggan</button><button class="nav-item" data-page="payments"><span>▧</span>Pembayaran digital</button><button class="nav-item" data-page="reports"><span>▥</span>Laporan usaha</button>
+<div class="nav-label">PENGELOLAAN SISTEM</div><button class="nav-item" data-page="admin"><span>♙</span>Administrator</button><button class="nav-item" data-page="settings"><span>⚙</span>Pengaturan</button><button class="nav-item" data-page="guide"><span>?</span>Panduan penggunaan</button>
+</nav><div class="sidebar-bottom"><div class="demo-note"><i></i><div><b>Mode demonstrasi</b><small>Data tersimpan di perangkat ini</small></div></div><div class="profile-mini"><div class="avatar">OW</div><div><b id="sideUser">Pemilik</b><small>Administrator · Pemilik</small></div></div></div></aside>
+<div class="sidebar-scrim" id="scrim"></div>
+<main class="main-area"><header class="topbar"><div class="top-left"><button class="icon-btn menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button><div class="crumb">Counter Sukaraja <span>/</span> <b id="breadcrumb">Ringkasan usaha</b></div></div><div class="top-actions"><span class="demo-pill"><i></i> DEMO LOKAL</span><button class="icon-btn" id="installButton" hidden title="Pasang aplikasi">⇩</button><button class="icon-btn" id="helpButton" title="Panduan">?</button><div class="top-user"><div class="avatar">OW</div><div><b>Pemilik</b><small>Administrator</small></div></div></div></header>
+<section class="content" id="pageContent" aria-live="polite"></section><footer class="footer"><span>© 2026 Counter Sukaraja</span><span>Prototype 002 · HTML · CSS · JavaScript</span></footer></main></div>
+<div class="toast-region" id="toastRegion" aria-live="polite"></div><dialog class="dialog" id="appDialog"><form method="dialog"><div class="dialog-head"><div><small id="dialogEyebrow">FORMULIR</small><h2 id="dialogTitle">Tambah data</h2></div><button class="icon-btn" value="cancel" aria-label="Tutup">×</button></div><div id="dialogContent"></div><div class="dialog-actions"><button class="btn btn-secondary" value="cancel">Batal</button><button class="btn btn-primary" id="dialogSave" value="default">Simpan</button></div></form></dialog>
+<script src="src/js/app.js" defer></script></body></html>
